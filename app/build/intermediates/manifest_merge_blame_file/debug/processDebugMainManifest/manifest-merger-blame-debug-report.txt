@@ -1,0 +1,159 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.dataandroidbot"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:4:5-67
+11-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:5:5-77
+12-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:5:22-74
+13    <uses-permission android:name="android.permission.USE_BIOMETRIC" /> <!-- suppress DeprecatedClassUsageInspection -->
+13-->[androidx.biometric:biometric:1.2.0-alpha05] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/3fb6449493057b786176647fd5684b09/transformed/biometric-1.2.0-alpha05/AndroidManifest.xml:22:5-72
+13-->[androidx.biometric:biometric:1.2.0-alpha05] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/3fb6449493057b786176647fd5684b09/transformed/biometric-1.2.0-alpha05/AndroidManifest.xml:22:22-69
+14    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+14-->[androidx.biometric:biometric:1.2.0-alpha05] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/3fb6449493057b786176647fd5684b09/transformed/biometric-1.2.0-alpha05/AndroidManifest.xml:25:5-74
+14-->[androidx.biometric:biometric:1.2.0-alpha05] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/3fb6449493057b786176647fd5684b09/transformed/biometric-1.2.0-alpha05/AndroidManifest.xml:25:22-71
+15
+16    <permission
+16-->[androidx.core:core:1.15.0] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/823e7fa92bec1f7c0b7490a6b97bc3b6/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+17        android:name="com.example.dataandroidbot.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.15.0] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/823e7fa92bec1f7c0b7490a6b97bc3b6/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.15.0] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/823e7fa92bec1f7c0b7490a6b97bc3b6/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.example.dataandroidbot.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.15.0] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/823e7fa92bec1f7c0b7490a6b97bc3b6/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.15.0] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/823e7fa92bec1f7c0b7490a6b97bc3b6/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:7:5-27:19
+23        android:name="com.example.dataandroidbot.MyApp"
+23-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:8:9-30
+24        android:allowBackup="true"
+24-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:9:9-35
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.15.0] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/823e7fa92bec1f7c0b7490a6b97bc3b6/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:icon="@drawable/ic_launcher"
+28-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:10:9-45
+29        android:label="@string/app_name"
+29-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:11:9-41
+30        android:networkSecurityConfig="@xml/network_security_config"
+30-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:15:9-69
+31        android:roundIcon="@drawable/ic_launcher"
+31-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:12:9-50
+32        android:supportsRtl="true"
+32-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:13:9-35
+33        android:theme="@style/Theme.ALLinOneAI"
+33-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:14:9-48
+34        android:usesCleartextTraffic="false" >
+34-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:16:9-45
+35        <activity
+35-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:18:9-26:20
+36            android:name="com.example.dataandroidbot.MainActivity"
+36-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:19:13-41
+37            android:exported="true"
+37-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:20:13-36
+38            android:theme="@style/Theme.ALLinOneAI" >
+38-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:21:13-52
+39            <intent-filter>
+39-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:22:13-25:29
+40                <action android:name="android.intent.action.MAIN" />
+40-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:23:17-69
+40-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:23:25-66
+41
+42                <category android:name="android.intent.category.LAUNCHER" />
+42-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:24:17-77
+42-->/data/data/com.termux/files/home/ALLinOneAI-billy/app/src/main/AndroidManifest.xml:24:27-74
+43            </intent-filter>
+44        </activity>
+45
+46        <provider
+46-->[androidx.emoji2:emoji2:1.3.0] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/d008dfb1f87c00a6a577500b51278f58/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+47            android:name="androidx.startup.InitializationProvider"
+47-->[androidx.emoji2:emoji2:1.3.0] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/d008dfb1f87c00a6a577500b51278f58/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+48            android:authorities="com.example.dataandroidbot.androidx-startup"
+48-->[androidx.emoji2:emoji2:1.3.0] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/d008dfb1f87c00a6a577500b51278f58/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+49            android:exported="false" >
+49-->[androidx.emoji2:emoji2:1.3.0] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/d008dfb1f87c00a6a577500b51278f58/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+50            <meta-data
+50-->[androidx.emoji2:emoji2:1.3.0] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/d008dfb1f87c00a6a577500b51278f58/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+51                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+51-->[androidx.emoji2:emoji2:1.3.0] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/d008dfb1f87c00a6a577500b51278f58/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+52                android:value="androidx.startup" />
+52-->[androidx.emoji2:emoji2:1.3.0] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/d008dfb1f87c00a6a577500b51278f58/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+53            <meta-data
+53-->[androidx.lifecycle:lifecycle-process:2.8.7] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/dbc95eb8b615594de13769ca99601a69/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+54                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+54-->[androidx.lifecycle:lifecycle-process:2.8.7] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/dbc95eb8b615594de13769ca99601a69/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+55                android:value="androidx.startup" />
+55-->[androidx.lifecycle:lifecycle-process:2.8.7] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/dbc95eb8b615594de13769ca99601a69/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+56            <meta-data
+56-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+57                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+57-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+58                android:value="androidx.startup" />
+58-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+59        </provider>
+60
+61        <activity
+61-->[androidx.compose.ui:ui-test-manifest:1.7.5] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/caa49fa5e2b57eb06760df2e41c9b5ce/transformed/ui-test-manifest-1.7.5/AndroidManifest.xml:23:9-25:39
+62            android:name="androidx.activity.ComponentActivity"
+62-->[androidx.compose.ui:ui-test-manifest:1.7.5] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/caa49fa5e2b57eb06760df2e41c9b5ce/transformed/ui-test-manifest-1.7.5/AndroidManifest.xml:24:13-63
+63            android:exported="true" />
+63-->[androidx.compose.ui:ui-test-manifest:1.7.5] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/caa49fa5e2b57eb06760df2e41c9b5ce/transformed/ui-test-manifest-1.7.5/AndroidManifest.xml:25:13-36
+64        <activity
+64-->[androidx.compose.ui:ui-tooling-android:1.7.5] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/adc2f7328100853171e965a26a0494d3/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+65            android:name="androidx.compose.ui.tooling.PreviewActivity"
+65-->[androidx.compose.ui:ui-tooling-android:1.7.5] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/adc2f7328100853171e965a26a0494d3/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+66            android:exported="true" />
+66-->[androidx.compose.ui:ui-tooling-android:1.7.5] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/adc2f7328100853171e965a26a0494d3/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+67
+68        <receiver
+68-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+69            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+69-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+70            android:directBootAware="false"
+70-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+71            android:enabled="true"
+71-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+72            android:exported="true"
+72-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+73            android:permission="android.permission.DUMP" >
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+74            <intent-filter>
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+75                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+76            </intent-filter>
+77            <intent-filter>
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+78                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+78-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+79            </intent-filter>
+80            <intent-filter>
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+81                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+82            </intent-filter>
+83            <intent-filter>
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+84                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] /data/data/com.termux/files/home/.gradle/caches/9.9.4/transforms/8f24eeae34a1d86394119da3eb7095c0/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+85            </intent-filter>
+86        </receiver>
+87    </application>
+88
+89</manifest>

@@ -47,7 +47,7 @@ class ChatRepository(private val context: Context) {
         val request = when (provider) {
             AiProvider.OLLAMA -> {
                 Request.Builder()
-                    .url("http://10.0.2.2:11434/v1/chat/completions")
+                    .url("http://YOUR_IP_HERE:11434/v1/chat/completions")
                     .post(requestBody)
                     .build()
             }
